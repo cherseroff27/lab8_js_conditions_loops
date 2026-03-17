@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Циклы и условия</title>
+    <link href="css/style.css" rel="stylesheet">
+
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <main>
+        <section class="task-section">
+            <h1>Лабораторная работа №8</h1>
+            
+            <article class="task">
+                <h2>Задание 1: Проверка четности числа</h2>
+                
+                <form id="evennessCheckForm">
+                    <div class="form-group">
+                        <label for="numberInput">Введите число:</label>
+                        <input type="number" 
+                            id="numberInput" 
+                            name="number"
+                            step="1"
+                            required
+                            aria-describedby="numberHelp"
+                        >
+                        <small id="numberHelp">Введите целое число для проверки на четность</small>
+                    </div>
+                    
+                    <button type="button" id="evennessCheckButton">
+                        Проверить четность
+                    </button>
+                </form>
+                
+                <div id="result" aria-live="polite" class="result-area"></div>
+            </article>
+
+            <article class="task">
+                <h2>Задание 2: Список чисел от 1 до 5</h2>
+                
+                <div class="list-container">
+                    <h3>Числа от 1 до 5:</h3>
+                    <div id="numberList" class="number-list"></div>
+                </div>
+                
+                <button type="button" id="generateListButton" class="btn">
+                    Сгенерировать список
+                </button>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
